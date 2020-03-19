@@ -1,4 +1,4 @@
-Welcome to the VKposter wiki!
+
 
 # Пошаговая инструкция
 ## Шаг 1. Получаем token 
